@@ -46,3 +46,21 @@ saveUser(user): Observable<any> {
 }
 ```
 This prevents the calling method from muting the user while it is being saved.
+
+***
+
+## Example 4
+
+```javascript
+  mutateFirstProfessor() {
+    this.visibleClasses[0].professor = 'Zebraman';
+  }
+
+  // Create new array and change first element. Fill the array with the remaining members using the spread operator ...
+  immutableMutateFirstProfessor() {
+    this.visibleClasses = [
+      Object.assign(this.visibleClasses[0], { professor: 'Zebraman' }),
+      ...this.visibleClasses.slice(1)
+    ]
+  }
+```
