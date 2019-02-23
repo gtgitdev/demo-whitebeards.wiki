@@ -7,3 +7,9 @@ Welcome to the demo-whitebeards wiki!
 * Try to stay DRY (Don’t Repeat Yourself) or T-DRY
 
 [Lift Guidelines](http://bguiz.github.io/js-standards/angularjs/application-structure-lift-principle/)
+
+## Recommended Modules
+* App
+* Core
+* Shared
+* Feature
