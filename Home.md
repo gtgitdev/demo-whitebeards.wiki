@@ -11,6 +11,8 @@ Welcome to the demo-whitebeards wiki!
 ## Recommended Modules
 * App
 * Core
-    * Shared singleton services
+  * Shared singleton services
+  * App level components
+    * Example: applications navigation bar
 * Shared
 * Feature
