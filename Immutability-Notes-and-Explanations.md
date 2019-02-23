@@ -13,3 +13,28 @@ Immutable:
 
 Original:
 ` this.currentUser.classes = this.currentUser.classes.filter(c => c.classId !== classId);`
+
+Immutable:
+`this.currentUser = Object.assign({}, this.currentUser, {classes: this.currentUser.classes.filter(c => c.classId !== classId)});`
+
+## Example 3
+
+Original:
+```
+saveUser(user): Observable<any> {
+    user.classes = user.classes || [];
+    this.currentUser = user;
+
+    return Observable.empty().delay(1000);
+}
+```
+Immutable:
+```javascript
+saveUser(user): Observable<any> { 
+    user.classes = user.classes || [];
+    this.currentUser = Object.assign({}, user, {classes: user.classes || []});
+
+    return Observable.empty().delay(1000);
+}
+```
+This prevents the calling method from muting the user while it is being saved.
