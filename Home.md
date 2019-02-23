@@ -1,6 +1,6 @@
 Welcome to the demo-whitebeards wiki!
 
-## LIFT guidelines ()
+## LIFT guidelines
 * Locating our code is easy
 * Identify code at a glance
 * Flat structure as long as we can
