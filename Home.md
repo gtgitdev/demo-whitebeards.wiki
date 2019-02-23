@@ -1,5 +1,7 @@
 Welcome to the demo-whitebeards wiki!
 
+Push private methods below public.
+
 ## LIFT guidelines
 * Locating our code is easy
 * Identify code at a glance
