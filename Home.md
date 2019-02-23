@@ -15,4 +15,6 @@ Welcome to the demo-whitebeards wiki!
   * App level components
     * Example: applications navigation bar
 * Shared
+  * Shared components, directives, and pipes
+    * Example: loading spinner component
 * Feature
