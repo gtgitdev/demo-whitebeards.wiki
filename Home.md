@@ -18,3 +18,4 @@ Welcome to the demo-whitebeards wiki!
   * Shared components, directives, and pipes
     * Example: loading spinner component
 * Feature
+  *Feature level components, services, directives, and pipes
